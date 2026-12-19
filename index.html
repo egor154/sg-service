@@ -1,0 +1,116 @@
+<?php
+$sent = isset($_GET['sent']) && $_GET['sent'] === '1';
+$error = isset($_GET['error']);
+?>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="СГ-Сервис: диагностика и ремонт автомобильных стартеров и генераторов. Запись на ремонт, консультация и проверка электрооборудования автомобиля.">
+  <meta name="theme-color" content="#111418">
+  <title>СГ-Сервис — ремонт стартеров и генераторов</title>
+  <link rel="canonical" href="https://сг-сервис.рф/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a class="logo" href="#top" aria-label="СГ-Сервис — на главную"><span class="logo__mark">СГ</span><span>СГ-СЕРВИС<span class="logo__dot">.</span><small>РЕМОНТ СТАРТЕРОВ И ГЕНЕРАТОРОВ</small></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О нас</a><a href="#contacts">Контакты</a>
+      <a class="nav__phone" href="tel:+79990000000">+7 (999) 000-00-00</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero__glow"></div>
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <div class="eyebrow"><span class="pulse"></span> АВТОЭЛЕКТРИКА И АГРЕГАТНЫЙ РЕМОНТ</div>
+      <h1>Ремонтируем<br><em>стартеры</em> и <em>генераторы</em></h1>
+      <p class="hero__lead">Вернём уверенный запуск двигателя и стабильную зарядку аккумулятора. Диагностика, ремонт и замена неисправных компонентов.</p>
+      <div class="hero__actions"><a class="btn btn--primary" href="#request">Записаться на ремонт <span>↗</span></a><a class="btn btn--ghost" href="#services">Наши услуги</a></div>
+      <div class="hero__facts"><div><strong>12 мес.</strong><span>гарантия*</span></div><div><strong>1 день</strong><span>часто хватает на ремонт*</span></div><div><strong>Для любых</strong><span>марок авто</span></div></div>
+      <small class="fineprint">*Условия и сроки зависят от неисправности и согласовываются после диагностики.</small>
+    </div>
+    <div class="hero__visual" aria-label="Иллюстрация автомобильного стартера">
+      <div class="visual-card visual-card--top"><span class="visual-card__icon">⚙</span><span>ТОЧНАЯ ДИАГНОСТИКА</span></div>
+      <div class="gear gear--outer"></div><div class="gear gear--inner"></div>
+      <div class="visual-core"><span>START</span><b>⚡</b><span>POWER</span></div>
+      <div class="visual-card visual-card--bottom"><i></i> ЭЛЕКТРООБОРУДОВАНИЕ АВТО</div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip"><div class="container trust-strip__inner"><span>РАБОТАЕМ С:</span><b>ЛЕГКОВЫМИ АВТО</b><b>КОММЕРЧЕСКИМ ТРАНСПОРТОМ</b><b>ОТЕЧЕСТВЕННЫМИ И ИНОМАРКАМИ</b></div></section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">ЧЕМ МОЖЕМ ПОМОЧЬ</div><h2>Наши <em>услуги</em></h2></div><p>Находим причину неисправности, согласовываем стоимость и выполняем необходимые работы.</p></div>
+    <div class="service-grid">
+      <article class="service-card"><div class="service-card__number">01</div><div class="service-icon">↻</div><h3>Ремонт стартеров</h3><p>Проверка и восстановление стартера, замена изношенных деталей, втягивающего реле и щёточного узла.</p><a href="#request">Оставить заявку <span>↗</span></a></article>
+      <article class="service-card service-card--featured"><div class="service-card__number">02</div><div class="service-icon">ϟ</div><h3>Ремонт генераторов</h3><p>Диагностика системы зарядки, ремонт генератора, замена регулятора напряжения, диодного моста и подшипников.</p><a href="#request">Оставить заявку <span>↗</span></a></article>
+      <article class="service-card"><div class="service-card__number">03</div><div class="service-icon">⌕</div><h3>Диагностика</h3><p>Проверка стартера, генератора и цепей зарядки. Помогаем определить источник проблемы.</p><a href="#request">Оставить заявку <span>↗</span></a></article>
+      <article class="service-card"><div class="service-card__number">04</div><div class="service-icon">＋</div><h3>Замена агрегатов</h3><p>Подбор и установка исправного стартера или генератора с предварительным согласованием.</p><a href="#request">Оставить заявку <span>↗</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual"><div class="about-visual__label">АВТОЭЛЕКТРИКА<br><b>БЕЗ ЛИШНИХ СЛОВ</b></div><div class="about-ring">⚙</div><div class="about-stamp">ПРОВЕРКА<br>КАЧЕСТВА</div></div>
+    <div class="about-copy"><div class="eyebrow">ПОЧЕМУ К НАМ ОБРАЩАЮТСЯ</div><h2>Понятный ремонт.<br><em>Честный подход.</em></h2><p>Мы сосредоточены на стартерах и генераторах — узлах, от которых зависит запуск двигателя и работа электросистемы автомобиля.</p>
+      <ul class="check-list"><li><b>01</b><span><strong>Сначала диагностика</strong>Определяем неисправность до начала ремонта.</span></li><li><b>02</b><span><strong>Стоимость согласуем заранее</strong>Объясняем, какие работы действительно нужны.</span></li><li><b>03</b><span><strong>Проверяем результат</strong>После ремонта проверяем работу агрегата.</span></li></ul>
+      <a class="btn btn--primary" href="#request">Получить консультацию <span>↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section prices-section" id="prices">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">ПРОЗРАЧНАЯ СТОИМОСТЬ</div><h2>Ориентировочные <em>цены</em></h2></div><p>Точная стоимость зависит от модели автомобиля, типа агрегата и перечня необходимых работ.</p></div>
+    <div class="price-list">
+      <div class="price-row"><div><strong>Диагностика стартера / генератора</strong><span>Проверка и определение неисправности</span></div><b>от 500 ₽</b></div>
+      <div class="price-row"><div><strong>Ремонт стартера</strong><span>Разборка, дефектовка, восстановление</span></div><b>от 1 500 ₽</b></div>
+      <div class="price-row"><div><strong>Ремонт генератора</strong><span>Ремонт узлов и замена комплектующих</span></div><b>от 1 800 ₽</b></div>
+      <div class="price-row"><div><strong>Замена стартера / генератора</strong><span>Работа по установке агрегата</span></div><b>от 1 500 ₽</b></div>
+    </div>
+    <p class="price-note">Цены на сайте являются примерными и не являются публичной офертой. Уточняйте актуальную стоимость по телефону.</p>
+  </div>
+</section>
+
+<section class="request-section" id="request">
+  <div class="container request-grid">
+    <div><div class="eyebrow">ЕСТЬ ПРОБЛЕМА С ЗАПУСКОМ ИЛИ ЗАРЯДКОЙ?</div><h2>Давайте <em>разберёмся.</em></h2><p>Оставьте заявку — свяжемся с вами, уточним симптомы и подскажем дальнейшие действия.</p><div class="request-contact"><span>Или позвоните напрямую</span><a href="tel:+79990000000">+7 (999) 000-00-00</a></div></div>
+    <form class="request-form" action="send.php" method="post">
+      <h3>Запись на диагностику</h3>
+      <?php if ($sent): ?><div class="form-alert form-alert--success">Заявка отправлена. Мы свяжемся с вами.</div><?php elseif ($error): ?><div class="form-alert">Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам.</div><?php endif; ?>
+      <label>Ваше имя<input type="text" name="name" placeholder="Как к вам обращаться" required maxlength="80"></label>
+      <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required maxlength="30"></label>
+      <label>Что случилось?<select name="service"><option>Неисправен стартер</option><option>Проблема с генератором</option><option>Нужна диагностика</option><option>Замена агрегата</option><option>Другое</option></select></label>
+      <label>Комментарий<textarea name="message" rows="3" placeholder="Марка автомобиля и симптомы (необязательно)" maxlength="1000"></textarea></label>
+      <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--primary btn--full" type="submit">Отправить заявку <span>↗</span></button>
+      <small>Нажимая кнопку, вы соглашаетесь на обработку персональных данных для связи по заявке.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="container footer__top">
+    <div><a class="logo logo--footer" href="#top"><span class="logo__mark">S</span><span>СТАРТЕР<span class="logo__dot">.</span><small>РЕМОНТ АВТОЭЛЕКТРИКИ</small></span></a><p>Ремонт и диагностика стартеров и генераторов.</p></div>
+    <div><h4>Навигация</h4><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О нас</a></div>
+    <div><h4>Контакты</h4><a href="tel:+79990000000">+7 (999) 000-00-00</a><span>Ижевск ...</span><span>Пн–Пт: 09:00–18:00</span></div>
+  </div>
+  <div class="container footer__bottom"><span>© <span id="year"></span> СГ-Сервис. Все права защищены.</span><a href="privacy.html">Политика конфиденциальности</a><span>Сайт-визитка</span></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
